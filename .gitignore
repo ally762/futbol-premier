@@ -1,0 +1,10 @@
+# local files
+.claude/
+.env*
+*.log
+Thumbs.db
+.DS_Store
+
+# old photos from earlier designs, not used on the site
+assets/img/approach-*.jpg
+assets/img/exp-*.jpg
